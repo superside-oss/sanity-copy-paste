@@ -1,6 +1,6 @@
 # @superside-oss/sanity-plugin-copy-paste
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin. For Sanity Studio v3, use version 1.x.
 
 With this plugin, you can finally copy/paste referenced blocks in `array` type of fields in Sanity Studio.
 
